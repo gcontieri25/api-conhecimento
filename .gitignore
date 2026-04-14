@@ -1,0 +1,7 @@
+# Ignorar dependências
+node_modules/
+
+# Ignorar variáveis de ambiente
+.env
+# Ignorar lock files (opcional)
+package-lock.json
